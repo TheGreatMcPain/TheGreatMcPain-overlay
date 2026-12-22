@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>pastalian46@gmail.com</email>
+		<name>Takuya Wakazono</name>
+	</maintainer>
+	<maintainer type="person">
+		<email>ghostyn678+git@gmail.com</email>
+		<name>dsaf</name>
+	</maintainer>
+	<maintainer type="person">
+		<email>james@thegreatmcpain.xyz</email>
+		<name>James McClain</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">ilya-zlobintsev/LACT</remote-id>
+	</upstream>
+</pkgmetadata>
